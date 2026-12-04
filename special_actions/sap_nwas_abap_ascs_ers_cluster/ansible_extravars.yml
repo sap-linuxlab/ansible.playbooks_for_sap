@@ -226,7 +226,7 @@ sap_playbook_swpm_inifile_sections:
     - swpm_installation_media
     - swpm_installation_media_swpm2_hana
     - credentials
-    - credentials_hana=
+    - credentials_hana
     - nw_config_other
     - nw_config_central_services_abap
     - nw_config_ports
